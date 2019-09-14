@@ -1,8 +1,8 @@
 The main reason I wrote this script was to automate the collection of content from RSS Feeds, via cron. This document will help explain some of the considerations that one must have when configuring the rssbot runner via crontab automation.
 
-## Feed-scraping automation strategy considerations
+## Feed-scraping automation strategies
 
-There are various factors to consider when determining the best interval to execute your rssbot via crontab automation.
+There are various factors to consider when determining the best automation strategy for your rssbot.
 
 * How many feeds am I indexing?
 * How much bandwidth am I paying for on my server/vm/cloud/etc.?
