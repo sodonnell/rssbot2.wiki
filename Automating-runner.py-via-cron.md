@@ -1,8 +1,6 @@
-# Automation via cron
+The main reason I wrote this script was to automate the collection of content from RSS Feeds, via cron. This document will help explain some of the considerations that one must have when configuring the rssbot runner via crontab automation.
 
-The main reason I wrote this script was to automate the collection of content from RSS Feeds, via cron.
-
-## crontab interval
+## Feed-scraping automation strategy considerations
 
 There are various factors to consider when determining the best interval to execute your rssbot via crontab automation.
 
@@ -15,7 +13,7 @@ There are various factors to consider when determining the best interval to exec
 
 These are all valid questions. There is no single or perfect answer. It's really subjective to how/where/when you use it.
 
-## Feed Inventory Capacity Planning and Performance Considerations
+## Inventory capacity planning and performance considerations
 
 ### Small RSS Feed Inventory
 
@@ -29,7 +27,7 @@ If you have more than 1000 feeds in your RSS feed inventory, then you'll need to
 
 By default, the runner.py script will scrape 250 randomly selected feeds from your RSS Feed Inventory, so there really is no out-of-the-box solution, if you're scraping thousands of feeds.
 
-## Feed-scraping interval considerations
+## Inventory content considerations
 
 ### Personal Blogs
 
