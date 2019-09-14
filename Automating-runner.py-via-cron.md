@@ -1,8 +1,8 @@
-## Automation via cron
+# Automation via cron
 
 The main reason I wrote this script was to automate the collection of content from RSS Feeds, via cron.
 
-### crontab interval
+## crontab interval
 
 There are various factors to consider when determining the best interval to execute your rssbot via crontab automation.
 
@@ -15,23 +15,27 @@ There are various factors to consider when determining the best interval to exec
 
 These are all valid questions. There is no single or perfect answer. It's really subjective to how/where/when you use it.
 
-#### Small RSS Feed Inventory
+## Feed Inventory Capacity Planning and Performance Considerations
+
+### Small RSS Feed Inventory
 
 If you have less than 1000 feeds in your RSS feed inventory, then you should probably only run this script no more than a few times a day. 
 
 Most likely, you'll only need to execute this script a few times a day, depending on the frequency of new content being published by the feeds that you're indexing.
 
-#### Large RSS Feed Inventory
+### Large RSS Feed Inventory
 
 If you have more than 1000 feeds in your RSS feed inventory, then you'll need to consider developing your own strategy to best manage the content you're consuming.
 
 By default, the runner.py script will scrape 250 randomly selected feeds from your RSS Feed Inventory, so there really is no out-of-the-box solution, if you're scraping thousands of feeds.
 
-#### Personal Blogs
+## Feed-scraping interval considerations
+
+### Personal Blogs
 
 Since most personal blogs publish limited amounts of content per day, you don't need to keep hammering at their feed every hour. One to two times a day is generally fine.
 
-#### Mainstream News/Blogs
+### Mainstream News/Blogs
 
 Corporate/mainstream news/blog sites generally publish dozens of articles per day, so this is something to consider when determining your crontab interval. 
 
