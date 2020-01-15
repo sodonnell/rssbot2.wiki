@@ -38,12 +38,6 @@ docker push seanodonnell/rssbot2
 docker rmi -f seanodonnell/rssbot2
 ```
 
-## Removing the Docker Image from Dockerhub Registry
-
-```
-docker registry rmi seanodonnell/rssbot2:latest
-```
-
 # End-User Notes
 
 ## Install the rssbot2 Docker Container from Dockerhub
