@@ -56,6 +56,24 @@ docker pull seanodonnell/rssbot2
 docker run -it seanodonnell/rssbot2
 ```
 
+## Running the rssbot2 Docker Image as a daemon process
+
+```
+docker run -dit seanodonnell/rssbot2
+```
+
+## Restarting the rssbot2 Docker Image as a daemon process
+
+```
+docker run -dit --restart unless-stopped seanodonnell/rssbot2
+```
+
+## Connecting to the Docker Image daemon process
+
+```
+docker exec -it `sudo docker ps -q` /bin/bash -c "export TERM=xterm; exec bash"
+```
+
 ## Removing the rssbot2 Docker Image
 
 ```
