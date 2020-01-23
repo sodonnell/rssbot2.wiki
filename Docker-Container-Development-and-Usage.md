@@ -74,6 +74,11 @@ docker run -dit --restart unless-stopped seanodonnell/rssbot2
 docker exec -it `sudo docker ps -q` /bin/bash -c "export TERM=xterm; exec bash"
 ```
 
+## Stoping the rssbot2 Docker Image Daemon Process
+
+```
+docker stop `sudo docker ps -q`
+```
 ## Removing the rssbot2 Docker Image
 
 ```
